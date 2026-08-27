@@ -9,10 +9,12 @@
 ### 🚀 Comece aqui
 - [[Home]]
 - [[Primeiros Passos]]
+- [[Tutorial GitHub Iniciantes]]
 
-### 📚 Pedagogia
+### 📚 Pedagogia & Conteúdo
 - [[Metodologias Ativas]]
 - [[Padroes de Conteudo Educacional]]
+- [[Etica Pedagogica]]
 
 ### 🎨 Design & Inclusão
 - [[Identidade Visual]]
@@ -20,17 +22,29 @@
 
 ### 💻 Desenvolvimento
 - [[Guia Tecnico]]
-- [[Uso Responsavel de IA]]
 
-### 🏛️ Comunidade
+### 🤖 IA & Conteúdo Interativo
+- [[Uso Responsavel de IA]]
+- [[Engenharia de Prompt para Educadores]]
+- [[Prompts Exemplos]]
+- [[H5P]]
+
+### 🏛️ Comunidade & Futuro
 - [[Como Decidimos]]
 - [[Badges e XP]]
+- [[Roadmap]]
 - [[FAQ]]
 
 ---
 
-### 🔗 Links oficiais
-- [🐙 Organização](https://github.com/Bio-Tech-Edu)
-- [💬 Discussions](https://github.com/Bio-Tech-Edu/discussions)
+### 🔗 Documentos oficiais
 - [📜 Código de Conduta](https://github.com/Bio-Tech-Edu/.github/blob/main/CODE_OF_CONDUCT.md)
 - [🤝 Contribuir](https://github.com/Bio-Tech-Edu/.github/blob/main/CONTRIBUTING.md)
+- [💬 Suporte](https://github.com/Bio-Tech-Edu/.github/blob/main/SUPPORT.md)
+- [🛡️ Segurança](https://github.com/Bio-Tech-Edu/.github/blob/main/SECURITY.md)
+- [🏛️ Governança](https://github.com/Bio-Tech-Edu/.github/blob/main/GOVERNANCE.md)
+- [💬 DISCUSSIONS.md](https://github.com/Bio-Tech-Edu/.github/blob/main/DISCUSSIONS.md)
+
+### 🐙 Links externos
+- [🐙 Organização](https://github.com/Bio-Tech-Edu)
+- [💬 Discussions](https://github.com/Bio-Tech-Edu/discussions)
