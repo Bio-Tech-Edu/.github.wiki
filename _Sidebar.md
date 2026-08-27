@@ -12,7 +12,7 @@
 
 ### 📚 Pedagogia
 - [[Metodologias Ativas]]
-- [[Padroes de Conteúdo Educacional]]
+- [[Padroes de Conteudo Educacional]]
 
 ### 🎨 Design & Inclusão
 - [[Identidade Visual]]
