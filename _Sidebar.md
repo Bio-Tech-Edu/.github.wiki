@@ -12,15 +12,15 @@
 
 ### 📚 Pedagogia
 - [[Metodologias Ativas]]
-- [[Padrões de Conteúdo Educacional]]
+- [[Padroes de Conteúdo Educacional]]
 
 ### 🎨 Design & Inclusão
 - [[Identidade Visual]]
 - [[Guia de Acessibilidade]]
 
 ### 💻 Desenvolvimento
-- [[Guia Técnico]]
-- [[Uso Responsável de IA]]
+- [[Guia Tecnico]]
+- [[Uso Responsavel de IA]]
 
 ### 🏛️ Comunidade
 - [[Como Decidimos]]
