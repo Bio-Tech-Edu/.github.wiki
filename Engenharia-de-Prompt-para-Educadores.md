@@ -253,7 +253,7 @@ Ao integrar H5P com nossos OADs (Cinética, Equilíbrio etc.), peça sempre:
 Este guia se conecta diretamente com:
 
 - 📜 [CODE_OF_CONDUCT.md — Seção IA Responsável](https://github.com/Bio-Tech-Edu/.github/blob/main/CODE_OF_CONDUCT.md#-uso-responsável-de-inteligência-artificial)
-- 🤖 [[Uso Responsável de IA]]
+- 🤖 [[Uso Responsavel de IA]]
 - 📚 [[Etica Pedagogica]]
 
 ### Princípios da UNESCO (2024) que se aplicam:
