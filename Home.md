@@ -23,39 +23,44 @@ Esta Wiki é o **centro de documentação colaborativa** da organização [Bio-T
 | Seção | Página | O que você encontra |
 |:---|:---|:---|
 | 🚀 **Comece aqui** | [[Primeiros Passos]] | Como entrar na comunidade e fazer sua primeira contribuição |
+| 🐙 **GitHub para iniciantes** | [[Tutorial GitHub Iniciantes]] | Guia no-dev de contribuição (sem programar) |
 | 📚 **Pedagogia** | [[Metodologias Ativas]] | ABP, Gamificação, Sala Invertida e TDIC na prática |
 | 🧬 **Conteúdo** | [[Padroes de Conteudo Educacional]] | Como criar e revisar OADs e REAs |
+| ⚖️ **Ética** | [[Etica Pedagogica]] | Fundamentos freireanos + boas práticas e o que rejeitamos |
 | 🎨 **Design** | [[Identidade Visual]] | Paleta, tipografia, logos e templates da marca |
 | ♿ **Acessibilidade** | [[Guia de Acessibilidade]] | Alt-text, contraste, legibilidade e inclusão |
 | 💻 **Técnico** | [[Guia Tecnico]] | Ambiente, padrões de código e Conventional Commits |
-| 🤖 **IA** | [[Uso Responsavel de IA]] | Políticas e boas práticas com ferramentas de IA |
+| 🤖 **IA responsável** | [[Uso Responsavel de IA]] | Política prática de IA na comunidade |
+| ✍️ **Engenharia de Prompt** | [[Engenharia de Prompt para Educadores]] | Como conversar com IA para ensinar (com seção de [[H5P]]) |
+| 📚 **Coletânea de prompts** | [[Prompts Exemplos]] | Prompts prontos por disciplina e finalidade |
+| 🧩 **Conteúdo interativo (H5P)** | [[H5P]] | Guia completo de H5P: tipos, criação, integração e IA |
 | 🏛️ **Governança** | [[Como Decidimos]] | Papéis, decisões e processos da comunidade |
 | 🏆 **Reconhecimento** | [[Badges e XP]] | Sistema gamificado de reconhecimento |
+| 🗺️ **Roadmap** | [[Roadmap]] | Prioridades e visão de futuro da comunidade |
 | ❓ **Ajuda** | [[FAQ]] | Perguntas frequentes |
 
 ---
 
 ## 📌 Documentos oficiais (fora da Wiki)
 
-Documentos **normativos** (que exigem versionamento formal) ficam na raiz do repositório:
+Documentos **normativos** ficam na raiz do repositório `.github`:
 
-- 📖 [README.md](https://github.com/Bio-Tech-Edu/.github/blob/main/README.md) — apresentação da comunidade
-- 📜 [CODE_OF_CONDUCT.md](https://github.com/Bio-Tech-Edu/.github/blob/main/CODE_OF_CONDUCT.md) — conduta e IA responsável
-- 🤝 [CONTRIBUTING.md](https://github.com/Bio-Tech-Edu/.github/blob/main/CONTRIBUTING.md) — guia de contribuição
-- 🛡️ [SECURITY.md](https://github.com/Bio-Tech-Edu/.github/blob/main/SECURITY.md) — política de segurança
-- 💬 [SUPPORT.md](https://github.com/Bio-Tech-Edu/.github/blob/main/SUPPORT.md) — canais de suporte
-- 🏛️ [GOVERNANCE.md](https://github.com/Bio-Tech-Edu/.github/blob/main/GOVERNANCE.md) — governança
+- 📖 [README.md](https://github.com/Bio-Tech-Edu/.github/blob/main/README.md)
+- 💬 [DISCUSSIONS.md](https://github.com/Bio-Tech-Edu/.github/blob/main/DISCUSSIONS.md)
+- 📜 [CODE_OF_CONDUCT.md](https://github.com/Bio-Tech-Edu/.github/blob/main/CODE_OF_CONDUCT.md)
+- 🤝 [CONTRIBUTING.md](https://github.com/Bio-Tech-Edu/.github/blob/main/CONTRIBUTING.md)
+- 🛡️ [SECURITY.md](https://github.com/Bio-Tech-Edu/.github/blob/main/SECURITY.md)
+- 💬 [SUPPORT.md](https://github.com/Bio-Tech-Edu/.github/blob/main/SUPPORT.md)
+- 🏛️ [GOVERNANCE.md](https://github.com/Bio-Tech-Edu/.github/blob/main/GOVERNANCE.md)
 
 ---
 
 ## ✏️ Como editar esta Wiki
 
-A Wiki segue as mesmas regras de contribuição do restante da organização:
-
 1. **Páginas novas** → abra uma [Discussion](https://github.com/Bio-Tech-Edu/discussions) propondo o tema antes de criar.
-2. **Correções pequenas** (typos, links quebrados) → podem ser editadas diretamente por mantenedores(as).
+2. **Correções pequenas** → podem ser editadas diretamente por mantenedores(as).
 3. **Mudanças estruturais** → seguem o processo de decisão descrito em [[Como Decidimos]].
-4. Toda página deve seguir os [[Padrões de Conteúdo Educacional]] e o [[Guia de Acessibilidade]].
+4. Toda página deve seguir os [[Padroes de Conteudo Educacional]] e o [[Guia de Acessibilidade]].
 
 ---
 
