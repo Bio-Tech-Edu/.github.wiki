@@ -24,11 +24,11 @@ Esta Wiki é o **centro de documentação colaborativa** da organização [Bio-T
 |:---|:---|:---|
 | 🚀 **Comece aqui** | [[Primeiros Passos]] | Como entrar na comunidade e fazer sua primeira contribuição |
 | 📚 **Pedagogia** | [[Metodologias Ativas]] | ABP, Gamificação, Sala Invertida e TDIC na prática |
-| 🧬 **Conteúdo** | [[Padrões de Conteúdo Educacional]] | Como criar e revisar OADs e REAs |
+| 🧬 **Conteúdo** | [[Padroes de Conteudo Educacional]] | Como criar e revisar OADs e REAs |
 | 🎨 **Design** | [[Identidade Visual]] | Paleta, tipografia, logos e templates da marca |
 | ♿ **Acessibilidade** | [[Guia de Acessibilidade]] | Alt-text, contraste, legibilidade e inclusão |
-| 💻 **Técnico** | [[Guia Técnico]] | Ambiente, padrões de código e Conventional Commits |
-| 🤖 **IA** | [[Uso Responsável de IA]] | Políticas e boas práticas com ferramentas de IA |
+| 💻 **Técnico** | [[Guia Tecnico]] | Ambiente, padrões de código e Conventional Commits |
+| 🤖 **IA** | [[Uso Responsavel de IA]] | Políticas e boas práticas com ferramentas de IA |
 | 🏛️ **Governança** | [[Como Decidimos]] | Papéis, decisões e processos da comunidade |
 | 🏆 **Reconhecimento** | [[Badges e XP]] | Sistema gamificado de reconhecimento |
 | ❓ **Ajuda** | [[FAQ]] | Perguntas frequentes |
