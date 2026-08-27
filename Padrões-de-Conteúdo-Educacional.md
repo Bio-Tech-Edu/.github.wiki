@@ -12,12 +12,71 @@
 
 ---
 
+## 📐 Anatomia de um OAD
+
+Todo OAD da comunidade possui esta estrutura mínima:
+
+```oad-exemplo/ 
+├── README.md # Apresentação pedagógica do objeto 
+├── LICENSE # Licença aberta (MIT para código / CC BY-SA para conteúdo) 
+├── assets/ # Imagens, ícones, mídia (otimizadas!) 
+├── docs/ │ 
+├── PLANO_DE_AULA.md # Guia do educador: objetivos, tempo, avaliação │ 
+└── REFERENCIAS.md # Fontes científicas citadas 
+└── src/ # Código interativo (quando houver)
+```
+---
+
 ## 🧠 Princípios de Design Educacional
 
 Para que um OAD vá além da memorização e alcance a **Aprendizagem Significativa**, ele deve seguir três princípios básicos em nossa comunidade:
 1. **Ancoragem:** O conteúdo deve se conectar à realidade do estudante (ex: ecossistemas locais, problemas do cotidiano).
 2. **Agência:** O estudante não apenas "lê e clica em avançar", ele faz escolhas que impactam sua jornada.
 3. **Integração Metodológica:** O código e o design da interface devem servir às metodologias (ABP, Storytelling, Gamificação), e não o contrário.
+
+---
+
+## ✍️ Padrões de escrita
+
+| Regra | Exemplo |
+|:---|:---|
+| Linguagem clara e direta | ✅ "Dissolva o sal na água" / ❌ "Proceda à dissolução do soluto" |
+| Frases curtas (máx. ~25 palavras) | Priorize uma ideia por frase |
+| Voz ativa | ✅ "O estudante testa a hipótese" / ❌ "A hipótese é testada" |
+| Termos técnicos sempre explicados | Na primeira ocorrência, defina entre parênteses |
+| Exemplos contextualizados | Situações do cotidiano do público-alvo |
+
+---
+
+## 🔬 Rigor científico
+
+1. **Toda afirmação científica** deve ser rastreável a uma fonte confiável (artigo, livro didático, portal oficial como SBQ, SBF, MEC).
+2. **Simplificações didáticas** devem ser sinalizadas: *"modelo simplificado — na realidade..."*
+3. Revisões de conteúdo científico passam obrigatoriamente por um(a) **Revisor(a) Pedagógico(a)** (ver [GOVERNANCE.md](https://github.com/Bio-Tech-Edu/.github/blob/main/GOVERNANCE.md)).
+
+---
+
+## 🏷️ Metadados obrigatórios de cada OAD
+
+No `README.md` de cada repositório de OAD, inclua:
+
+- **Disciplina e tema** (ex.: Química — Soluções)
+- **Nível de ensino** (Ensino Médio, Técnico, Superior)
+- **Competências BNCC** relacionadas (quando aplicável)
+- **Duração estimada** de aplicação
+- **Pré-requisitos** de conhecimento
+- **Metodologia ativa** utilizada
+- **Licença** do conteúdo
+
+---
+
+## 🚫 O que evitar
+
+- ❌ Conteúdo gerado por IA **sem revisão humana especializada** (ver [[Uso Responsável de IA]])
+- ❌ Imagens sem licença clara ou sem `alt-text`
+- ❌ "Textão" sem recursos visuais de apoio
+- ❌ Atividades sem feedback ao estudante
+- ❌ Recursos que exigem internet de alta velocidade sem alternativa *offline*
 
 ---
 
@@ -69,3 +128,8 @@ Nossos OADs são construídos com foco em **acessibilidade** e **performance** (
 ```html
 <title>Nome do OAD · Disciplina · Instituição Parceira</title>
 <meta name="description" content="Descrição contendo as metodologias (Gamificação, ABP) e o objetivo (ENEM).">
+```
+
+---
+
+➡️ **Veja também:** [[Metodologias Ativas]] · [[Guia de Acessibilidade]]
