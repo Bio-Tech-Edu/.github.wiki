@@ -1,14 +1,6 @@
 # 🧬 Padrões de Conteúdo Educacional
 
-> Como criar, revisar e publicar OADs (Objetos de Aprendizagem Digitais) e REAs (Recursos Educacionais Abertos) na comunidade Bio+Tech EduDesign, promovendo a **Aprendizagem Significativa**.
-
----
-
-## 📖 Sumário
-1. [Princípios de Design Educacional](#-princípios-de-design-educacional)
-2. [Anatomia de um OAD (Exemplo Prático)](#-anatomia-de-um-oad-exemplo-prático)
-3. [Diretrizes Técnicas e Código Base](#-diretrizes-técnicas-e-código-base)
-4. [Checklist de Publicação](#-checklist-de-publicação)
+> Como criar, revisar e publicar OADs (Objetos de Aprendizagem Digitais) e REAs (Recursos Educacionais Abertos) na comunidade.
 
 ---
 
@@ -16,23 +8,18 @@
 
 Todo OAD da comunidade possui esta estrutura mínima:
 
-```oad-exemplo/ 
-├── README.md # Apresentação pedagógica do objeto 
-├── LICENSE # Licença aberta (MIT para código / CC BY-SA para conteúdo) 
-├── assets/ # Imagens, ícones, mídia (otimizadas!) 
-├── docs/ │ 
-├── PLANO_DE_AULA.md # Guia do educador: objetivos, tempo, avaliação │ 
-└── REFERENCIAS.md # Fontes científicas citadas 
-└── src/ # Código interativo (quando houver)
 ```
----
-
-## 🧠 Princípios de Design Educacional
-
-Para que um OAD vá além da memorização e alcance a **Aprendizagem Significativa**, ele deve seguir três princípios básicos em nossa comunidade:
-1. **Ancoragem:** O conteúdo deve se conectar à realidade do estudante (ex: ecossistemas locais, problemas do cotidiano).
-2. **Agência:** O estudante não apenas "lê e clica em avançar", ele faz escolhas que impactam sua jornada.
-3. **Integração Metodológica:** O código e o design da interface devem servir às metodologias (ABP, Storytelling, Gamificação), e não o contrário.
+oad-exemplo/
+├── README.md              # Apresentação pedagógica do objeto
+├── LICENSE                # Licença aberta (MIT para código / CC BY-SA para conteúdo)
+├── assets/                # Imagens, ícones, mídia (otimizadas!)
+├── docs/
+│   ├── PLANO_DE_AULA.md   # Guia do educador: objetivos, tempo, avaliação
+│   ├── MODELO_CONCEITUAL.md # Estrutura pedagógica e narrativa
+│   └── REFERENCIAS.md     # Fontes científicas citadas
+├── h5p/                   # Conteúdos interativos H5P (opcional) — ver [[H5P]]
+└── src/                   # Código interativo (quando houver)
+```
 
 ---
 
@@ -72,7 +59,7 @@ No `README.md` de cada repositório de OAD, inclua:
 
 ## 🚫 O que evitar
 
-- ❌ Conteúdo gerado por IA **sem revisão humana especializada** (ver [[Uso Responsável de IA]])
+- ❌ Conteúdo gerado por IA **sem revisão humana especializada** (ver [[Uso-Responsavel-de-IA.md]])
 - ❌ Imagens sem licença clara ou sem `alt-text`
 - ❌ "Textão" sem recursos visuais de apoio
 - ❌ Atividades sem feedback ao estudante
@@ -132,4 +119,4 @@ Nossos OADs são construídos com foco em **acessibilidade** e **performance** (
 
 ---
 
-➡️ **Veja também:** [[Metodologias Ativas]] · [[Guia de Acessibilidade]]
+➡️ **Veja também:** [[Metodologias Ativas]] · [[Guia de Acessibilidade]] · [[Etica Pedagogica]]
