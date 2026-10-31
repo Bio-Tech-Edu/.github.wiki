@@ -118,6 +118,53 @@ Reescreva o texto abaixo aplicando princípios de acessibilidade textual:
 Texto original: [colar aqui]
 ```
 
+### 3.4 Template: Gerar uma imagem/ infográfico com finalidade pedagógica:
+
+Para IA gerar uma imagem é necessário have detalhamento quanto mais, maior será o resultado produzido. 
+
+* [SUJEITO E AÇÃO CENTRAL]: Descreva quem está na imagem e o que está fazendo. Priorize termos concretos.
+
+* [AMBIENTE E DETALHES DE FUNDO]: Contextualize o espaço, preferindo fundos levemente desfocados para manter o foco no sujeito.
+
+* [ESTILO VISUAL E CÂMERA]:  Define o acabamento realista e corporativo, afastando a imagem de texturas "artificiais" de IA.
+
+* [PALETA DE CORES E ILUMINAÇÃO]: Direciona a estética e a identidade visual.
+
+* [PROPRIEDADES DA EDTECH / BRANDING]:  Elementos que reforçam a narrativa de educação e tecnologia humanizada.
+
+* `--ar 16:9`:  Parâmetro de proporção (aspect ratio) ideal para imagens de destaque (banners/hero images) em posts de blog. Se estiver usando o DALL-E 3 (via ChatGPT), substitua por uma instrução em texto no início: "Uma imagem horizontal na proporção 16:9..."
+
+
+|Formato e Parâmetro | Uso Educacional e Corporativo | Foco Visual | Adaptação para DALL-E 3 (ChatGPT)|
+| -- | -- | -- | -- |
+|🖥️ Paisagem (Widescreen)--ar 16:9 | Banners/hero images de blogs, slides de apresentação (PowerPoint, Google Slides, Canva), interfaces de AVAs e videoaulas no YouTube. | Cenários amplos, salas de aula híbridas, linhas do tempo horizontais ou infográficos de comparação lado a lado. | Descreva em linguagem natural no início do prompt: "Uma imagem widescreen horizontal na proporção de aspecto 16:9 mostrando..." ou selecione "Widescreen" na interface.|
+|📄 Retrato (Vertical)--ar 4:5 ou --ar 2:3 | Infográficos em tópicos, fluxogramas verticais, guias passo a passo para PDF/impressão e carrosséis educacionais no Instagram/LinkedIn. | Leitura de dados de cima para baixo e destaque do corpo inteiro de um personagem ou sujeito pedagógico. | Use comandos textuais como: "Uma imagem vertical no formato retrato (proporção 4:5)..." ou "Um infográfico vertical longo...".|
+|📱 Vertical Longo (Mobile)--ar 9:16 | Pílulas de conhecimento e microlearning para Instagram Stories, TikTok, YouTube Shorts ou comunidades no WhatsApp/Telegram. | Forte impacto rápido com pouco texto centralizado, focado no engajamento imediato e na leitura ágil na tela do celular. | Insira no início: "Uma imagem vertical para celular na proporção 9:16...".|
+|🔲 Quadrado (Square)--ar 1:1 | Avatares de perfis, ícones de módulos em aplicativos, ilustrações conceituais inseridas no texto do blog e posts de feed. | Centralização total da atenção no objeto principal (selos, livros, objetos 3D), eliminando distrações periféricas. | É o formato padrão. Caso precise reforçar, use: "Uma imagem quadrada na proporção 1:1...".|
+
+
+```
+Gere uma imagem contendo essas características:
+[SUJEITO E AÇÃO CENTRAL]:
+Uma professora negra de 35 anos apontando com entusiasmo para uma tela digital;
+[AMBIENTE E DETALHES DE FUNDO]:
+Ao fundo, uma sala de aula de tecnologia híbrida e colaborativa refletida por um espelho lateral;
+[ESTILO VISUAL E CÂMERA]: 
+Fotografia comercial autêntica, estilo editorial educacional, foto tirada com lente de 50mm, profundidade de campo rasa, foco nítido no sujeito, alta resolução;
+[PALETA DE CORES E ILUMINAÇÃO]:
+Iluminação natural suave vinda de uma janela lateral, tons quentes e acolhedores, paleta de cores equilibrada com tons azuis e brancos;
+[PROPRIEDADES DA EDTECH / BRANDING]:
+Atmosfera inspiradora, tecnológica, amigável e acessível. Sem elementos futuristas exagerados ou robôs.
+--ar 16:9
+
+Na sequência traga uma frase descritiva para acessibilidade digital [Alt-text descritivo para cada imagem gerada]
+- Frases curtas (máx. 20 palavras);
+- Voz ativa;
+- Sem jargão, sem explicação exagerada;
+- Nível de leitura do público alvo: Ensino Médio (rede pública).
+
+```
+
 ---
 
 ## 💡 4. Exemplo real da comunidade — Trilha de Equilíbrio Químico
