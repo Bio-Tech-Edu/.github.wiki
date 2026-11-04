@@ -120,7 +120,7 @@ Texto original: [colar aqui]
 
 ### 3.4 Template: Gerar uma imagem/ infográfico com finalidade pedagógica:
 
-Para IA gerar uma imagem é necessário have detalhamento quanto mais, maior será o resultado produzido. 
+Para IA gerar uma imagem é necessário have certo detalhamento a mais do que na produção textual, o que significca que melhor será o resultado produzido ou mais próximo do atender ao seu objetivo. Nesse sentido, é importante ter os seguintes componentes no prompt de geração de imagem ou infográfico:
 
 * [SUJEITO E AÇÃO CENTRAL]: Descreva quem está na imagem e o que está fazendo. Priorize termos concretos.
 
