@@ -39,6 +39,7 @@
 
 ### 🔗 Documentos oficiais
 - [📜 Código de Conduta](https://github.com/Bio-Tech-Edu/.github/blob/main/CODE_OF_CONDUCT.md)
+- [📜 Política de Comentários](https://github.com/Bio-Tech-Edu/.github/wiki/Politica-de-Comentarios)
 - [🤝 Contribuir](https://github.com/Bio-Tech-Edu/.github/blob/main/CONTRIBUTING.md)
 - [💬 Suporte](https://github.com/Bio-Tech-Edu/.github/blob/main/SUPPORT.md)
 - [🛡️ Segurança](https://github.com/Bio-Tech-Edu/.github/blob/main/SECURITY.md)
